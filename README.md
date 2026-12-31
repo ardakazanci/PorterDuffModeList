@@ -1,1 +1,30 @@
-![CleanShot 2024-05-02 at 22 18 35@2x](https://github.com/ardakazanci/PorterDuffModeList/assets/16366606/91d559c4-de31-4e5f-92bc-45ebf2a53722)
+# PorterDuff Modes in Jetpack Compose
+
+<p>
+  <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&amp;logoColor=white" alt="Kotlin"></a>
+  <a href="https://developer.android.com/compose"><img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose"></a>
+  <img src="https://img.shields.io/badge/min_SDK-24-3DDC84?logo=android&amp;logoColor=white" alt="Minimum SDK 24">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/ardakazanci/PorterDuffModeList?color=blue" alt="License"></a>
+  <a href="https://github.com/sponsors/ardakazanci"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&amp;logoColor=white" alt="Sponsor on GitHub"></a>
+  <a href="https://buymeacoffee.com/ardakazanci"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&amp;logoColor=000000" alt="Support on Buy Me a Coffee"></a>
+</p>
+
+Pick a `PorterDuff.Mode` from the list and see how it blends a green circle onto a blue rectangle.
+
+<img src="https://github.com/ardakazanci/PorterDuffModeList/assets/16366606/91d559c4-de31-4e5f-92bc-45ebf2a53722" width="600" alt="List of PorterDuff modes above a circle blended with a rectangle">
+
+## How it works
+
+- The list comes from `PorterDuff.Mode.entries`, so every mode is there.
+- `saveLayer` keeps the blending inside its own layer, so the background isn't affected.
+- The circle's paint uses `PorterDuffXfermode` with the selected mode.
+
+## Run it
+
+Clone the repository, open it in Android Studio and run the `app` configuration on a device or emulator with Android 7.0 (API 24) or later.
+
+To use the code in your own project, start from [`MainActivity.kt`](app/src/main/java/com/ardakazanci/porterduffmodelist/MainActivity.kt).
+
+## License
+
+[Apache License 2.0](LICENSE)
